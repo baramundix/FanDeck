@@ -42,7 +42,7 @@ Each fan has five profiles above its graph. A profile keeps the graph, the tempe
 
 ## Colours
 
-**Settings > Display** has light and dark themes and a choice of colours. Pick a ready-made one, or make your own with a full colour picker. **Tint the background** gives the whole window a hint of it. To go further, **Choose every colour myself** sets the buttons, graph line, background, side panel, boxes and text separately. Colours that would be hard to read are adjusted just enough.
+**Settings > Display** has ten ready-made themes, among them Midnight, Paper, Forest and Ember. Start from one and change any colour you like; your own mix is kept as **Yours**. Or keep FanDeck's own look, light or dark, and choose just its colour. Pick a ready-made one, or make your own with a full colour picker. **Tint the background** gives the whole window a hint of it. To go further, **Choose every colour myself** sets the buttons, graph line, background, side panel, boxes and text separately. Colours that would be hard to read are adjusted just enough.
 
 ## Closing and quitting
 
@@ -57,6 +57,7 @@ After a restart, profiles only come back if **Start with Windows** is on, in Set
 - A controlled motherboard fan goes to 100% if the CPU reaches 92°C. GPU fans do the same at 86°C.
 - If a temperature can't be read, the fan goes to 100%.
 - Motherboard fans never go below 20%, and GPU fans never go below the card's own minimum.
+- During an update, fans hold their speed for the few seconds FanDeck needs to restart. If the CPU or graphics card is very hot at that moment, the motherboard or graphics driver takes over instead.
 - If FanDeck crashes, it restarts itself. If it keeps crashing, motherboard fans go to 100% until you restart the PC.
 - Leave water pumps on Automatic.
 - If something closes FanDeck by force, a fan can stay at its last speed. Restart the PC to give it back to the motherboard.
