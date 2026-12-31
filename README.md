@@ -40,6 +40,10 @@ Each fan has five profiles above its graph. A profile keeps the graph, the tempe
 - **More** renames or clears the active profile, or saves the graph to another one.
 - **Silent**, **Balanced** and **Turbo** are starting points. Turbo runs the fans fastest for the lowest temperatures.
 
+## Colours
+
+**Settings > Display** has light and dark themes and a choice of colours. Pick a ready-made one, or make your own with the slider or a colour code. **Tint the background** gives the whole window a hint of it. Colours that would be hard to read are adjusted just enough.
+
 ## Closing and quitting
 
 - **Closing the window** keeps FanDeck running in the tray.
