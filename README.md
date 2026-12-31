@@ -1,6 +1,12 @@
 # FanDeck
 
-Simple fan control for Windows. Set CPU, GPU and case fan speeds by temperature graph, percentage or RPM, with five savable profiles per fan.
+Fan control for Windows that you don't have to be an expert to use.
+
+Fine-tuning your fans often means working through software packed with technical terms and settings. If you aren't well versed in all that, it is easy to get lost. FanDeck was made to bridge that gap: pick a fan, drag a graph, and see the temperature, speed and RPM as it happens. The finer controls are there when you want them, and out of the way when you don't.
+
+- Set CPU, graphics card and case fans by temperature graph, fixed percentage or RPM
+- Save up to five profiles for each fan
+- Make it yours with ten colour themes, or choose every colour yourself
 
 ![FanDeck showing a fan graph](pictures/fandeck.png)
 
@@ -21,7 +27,8 @@ Windows may warn that it doesn't recognise the app, because FanDeck has no paid 
 
 - **Automatic**: the motherboard or graphics driver is in charge. Every fan starts here.
 - **Graph**: drag points to set speed by temperature. Double-click adds a point, right-click removes one.
-  - **Fine-tune**, under the graph, has exact values for a point, and **Ramp up** and **Ramp down**. The ramps set how quickly the fan follows the graph, from Gentle to Instant. Overheating always goes straight to 100%.
+  - **Fine-tune**, under the graph, has exact values for a point, the steps points move in (0.1%, 1%, 5% or 10%), and **Ramp up** and **Ramp down**. The ramps set how quickly the fan follows the graph, from Gentle to Instant. Overheating always goes straight to 100%.
+  - **Follows** chooses the temperature behind the graph: CPU, graphics card or whichever is hotter. If your hardware reports them, you can also pick a single sensor, such as one CPU die (CCD), the graphics card's hot spot or its memory.
 - **Percentage**: a fixed share of full power.
 - **RPM**: a target speed. FanDeck adjusts the power until the fan reaches it.
 
@@ -33,7 +40,7 @@ RPM figures marked ≈ are estimates. They turn exact as FanDeck sees the fan ru
 
 ## Profiles
 
-Each fan has five profiles above its graph. A profile keeps the graph, the temperature it follows and its ramps. The active one is filled in and ticked; greyed names are still empty.
+Each fan has five profiles above its graph. A profile keeps the graph, the sensor it follows and its ramps. The active one is filled in and ticked; greyed names are still empty.
 
 - Click a profile to make it active. Clicking an empty one saves the current graph there.
 - After changing the graph, press **Save to Profile 1** (or whichever is active). The arrow beside it saves to a different profile.
@@ -42,7 +49,19 @@ Each fan has five profiles above its graph. A profile keeps the graph, the tempe
 
 ## Colours
 
-**Settings > Display** has ten ready-made themes, among them Midnight, Paper, Forest and Ember. Start from one and change any colour you like; your own mix is kept as **Yours**. Or keep FanDeck's own look, light or dark, and choose just its colour. Pick a ready-made one, or make your own with a full colour picker. **Tint the background** gives the whole window a hint of it. To go further, **Choose every colour myself** sets the buttons, graph line, background, side panel, boxes and text separately. Colours that would be hard to read are adjusted just enough.
+**Settings > Display** has ten ready-made themes, among them Midnight, Paper, Forest and Ember. Start from one and change any colour you like; your own mix is kept as **Yours**. Or keep FanDeck's own look, light or dark, and choose just its colour. **Tint the background** gives the whole window a hint of it. To go further, **Choose every colour myself** sets the buttons, graph line, background, side panel, boxes and text separately. Colours that would be hard to read are adjusted just enough.
+
+| ![Midnight theme](pictures/theme-midnight.png) | ![Paper theme](pictures/theme-paper.png) | ![Forest theme](pictures/theme-forest.png) |
+|:---:|:---:|:---:|
+| **Midnight** | **Paper** | **Forest** |
+| ![Ember theme](pictures/theme-ember.png) | ![Arctic theme](pictures/theme-arctic.png) | ![Blossom theme](pictures/theme-blossom.png) |
+| **Ember** | **Arctic** | **Blossom** |
+| ![Graphite theme](pictures/theme-graphite.png) | ![Grape theme](pictures/theme-grape.png) | ![Matrix theme](pictures/theme-matrix.png) |
+| **Graphite** | **Grape** | **Matrix** |
+
+Each one is only a starting point. Every colour can be changed:
+
+![Choosing a theme and colours in Settings](pictures/colours.png)
 
 ## Closing and quitting
 
@@ -68,8 +87,17 @@ Other fan software can control the same fans. FanDeck shows a warning when somet
 
 FanDeck checks this repository's releases and tells you when there is a new version. You choose when to install it, or let FanDeck install it while its window is closed (Settings, off by default). Updates without FanDeck's own signature are refused, and if a new version doesn't start properly, FanDeck goes back to the one before.
 
+## Credits
+
+FanDeck stands on other people's work:
+
+- [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) (MPL-2.0) reads the sensors and sets the fan speeds.
+- [PawnIO](https://pawnio.eu) is the driver that gives access to the motherboard. It is installed separately, from its own page.
+
+The licences of everything FanDeck includes are in the app, under **Settings > About**.
+
 ## Licence
 
-Copyright (c) 2026 baramundix. All rights reserved. You may download and use FanDeck for free. You may not copy, change, sell or share its code, or pass on changed versions, without permission.
+Copyright (c) 2026-2027 baramundix. All rights reserved. You may download and use FanDeck for free. You may not copy, change, sell or share its code, or pass on changed versions, without permission.
 
-Sensor and fan access is by [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor), which keeps its own licence (MPL-2.0). These terms do not apply to it or to the other libraries FanDeck includes.
+These terms do not apply to LibreHardwareMonitor or the other libraries FanDeck includes, which keep their own licences.
