@@ -5,6 +5,8 @@ Fan control for Windows that you don't have to be an expert to use.
 Fine-tuning your fans often means working through software packed with technical terms and settings. If you aren't well versed in all that, it is easy to get lost. FanDeck was made to bridge that gap: pick a fan, drag a graph, and see the temperature, speed and RPM as it happens. The finer controls are there when you want them, and out of the way when you don't.
 
 - Set CPU, graphics card and case fans by temperature graph, fixed percentage or RPM
+- A guided first setup finds each fan, names it and chooses how it runs
+- See the last hour of temperatures and speeds, and why a fan sped up
 - Save up to five profiles for each fan
 - Make it yours with ten colour themes, or choose every colour yourself
 
@@ -23,6 +25,12 @@ FanDeck is a personal project. It works with motherboards and graphics cards tha
 
 Windows may warn that it doesn't recognise the app, because FanDeck has no paid code-signing certificate. FanDeck asks for admin rights every time you open it, because Windows only allows fan control with them.
 
+## Your first few minutes
+
+The first time you open FanDeck, it speeds up one fan at a time and asks which one you noticed. Then you pick **Silent**, **Balanced** or **Turbo** for all of them. Water pumps are left on Automatic. You can run it again from **Settings > Fans**.
+
+![The setup asking which fan sped up](pictures/setup.png)
+
 ## Modes
 
 - **Automatic**: the motherboard or graphics driver is in charge. Every fan starts here.
@@ -37,6 +45,12 @@ Windows may warn that it doesn't recognise the app, because FanDeck has no paid 
 RPM figures marked ≈ are estimates. They turn exact as FanDeck sees the fan run at that speed.
 
 ![Fine-tune, open under the graph](pictures/fine-tune.png)
+
+## History
+
+**History**, at the bottom left, shows temperatures and fan speeds for up to the last hour. Under the graphs, each time a fan sped up is listed with the reason, such as the CPU getting hotter or a setting you changed. It is kept only while FanDeck is running, and nothing is sent anywhere.
+
+![History, with the reasons fans sped up](pictures/history.png)
 
 ## Profiles
 
@@ -73,7 +87,7 @@ After a restart, profiles only come back if **Start with Windows** is on, in Set
 
 ## Safety
 
-- A controlled motherboard fan goes to 100% if the CPU reaches 92°C. GPU fans do the same at 86°C.
+- A controlled motherboard fan goes to 100% if the CPU reaches 92°C (198°F). GPU fans do the same at 86°C (187°F).
 - If a temperature can't be read, the fan goes to 100%.
 - Motherboard fans never go below 20%, and GPU fans never go below the card's own minimum.
 - During an update, fans hold their speed for the few seconds FanDeck needs to restart. If the CPU or graphics card is very hot at that moment, the motherboard or graphics driver takes over instead.
