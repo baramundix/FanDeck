@@ -1,0 +1,70 @@
+# FanDeck
+
+Simple fan control for Windows. Set CPU, GPU and case fan speeds by temperature graph, percentage or RPM, with five savable profiles per fan.
+
+![FanDeck showing a fan graph](pictures/fandeck.png)
+
+FanDeck is a personal project. It works with motherboards and graphics cards that [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor) can control, though not every one has been tried. Changing fan speeds is at your own risk.
+
+## Install
+
+**Recommended: the setup.** It can start with Windows and update itself.
+
+1. Install the [.NET 10 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/10.0) and the [PawnIO](https://pawnio.eu) driver.
+2. Download `FanDeck-Setup` from [Releases](https://github.com/baramundix/FanDeck/releases) and run it.
+
+**Or the portable version.** Download `FanDeck-Portable` from the same page and run it from any folder. It has .NET built in, but still needs PawnIO for motherboard fans. Its settings go in a `FanDeck data` folder beside it. It can't start with Windows, and it tells you about new versions instead of installing them. Keep it somewhere only you can change, because it runs with admin rights.
+
+Windows may warn that it doesn't recognise the app, because FanDeck has no paid code-signing certificate. FanDeck asks for admin rights every time you open it, because Windows only allows fan control with them.
+
+## Modes
+
+- **Automatic**: the motherboard or graphics driver is in charge. Every fan starts here.
+- **Graph**: drag points to set speed by temperature. Double-click adds a point, right-click removes one.
+  - **Fine-tune**, under the graph, has exact values for a point, and **Ramp up** and **Ramp down**. The ramps set how quickly the fan follows the graph, from Gentle to Instant. Overheating always goes straight to 100%.
+- **Percentage**: a fixed share of full power.
+- **RPM**: a target speed. FanDeck adjusts the power until the fan reaches it.
+
+**Find this fan** spins a fan at full speed for a few seconds, so you can see which one it is and rename it.
+
+RPM figures marked ≈ are estimates. They turn exact as FanDeck sees the fan run at that speed.
+
+![Fine-tune, open under the graph](pictures/fine-tune.png)
+
+## Profiles
+
+Each fan has five profiles above its graph. A profile keeps the graph, the temperature it follows and its ramps. The active one is filled in and ticked; greyed names are still empty.
+
+- Click a profile to make it active. Clicking an empty one saves the current graph there.
+- After changing the graph, press **Save to Profile 1** (or whichever is active). The arrow beside it saves to a different profile.
+- **More** renames or clears the active profile, or saves the graph to another one.
+- **Silent**, **Balanced** and **Turbo** are starting points. Turbo runs the fans fastest for the lowest temperatures.
+
+## Closing and quitting
+
+- **Closing the window** keeps FanDeck running in the tray.
+- **Quit and keep my profile running** removes the window and tray icon, but FanDeck keeps controlling the fans in the background. Open FanDeck again to change or stop it.
+- **Quit and return fans to automatic** stops FanDeck completely.
+
+After a restart, profiles only come back if **Start with Windows** is on, in Settings.
+
+## Safety
+
+- A controlled motherboard fan goes to 100% if the CPU reaches 92°C. GPU fans do the same at 86°C.
+- If a temperature can't be read, the fan goes to 100%.
+- Motherboard fans never go below 20%, and GPU fans never go below the card's own minimum.
+- If FanDeck crashes, it restarts itself. If it keeps crashing, motherboard fans go to 100% until you restart the PC.
+- Leave water pumps on Automatic.
+- If something closes FanDeck by force, a fan can stay at its last speed. Restart the PC to give it back to the motherboard.
+
+Other fan software can control the same fans. FanDeck shows a warning when something overrides it.
+
+## Updates
+
+FanDeck checks this repository's releases and tells you when there is a new version. You choose when to install it, or let FanDeck install it while its window is closed (Settings, off by default). Updates without FanDeck's own signature are refused, and if a new version doesn't start properly, FanDeck goes back to the one before.
+
+## Licence
+
+Copyright (c) 2026 baramundix. All rights reserved. You may download and use FanDeck for free. You may not copy, change, sell or share its code, or pass on changed versions, without permission.
+
+Sensor and fan access is by [LibreHardwareMonitor](https://github.com/LibreHardwareMonitor/LibreHardwareMonitor), which keeps its own licence (MPL-2.0). These terms do not apply to it or to the other libraries FanDeck includes.
