@@ -5,7 +5,7 @@ Fan control for Windows that you don't have to be an expert to use.
 Fine-tuning your fans often means working through software packed with technical terms and settings. If you aren't well versed in all that, it is easy to get lost. FanDeck was made to bridge that gap: pick a fan, drag a graph, and see the temperature, speed and RPM as it happens. The finer controls are there when you want them, and out of the way when you don't.
 
 - Set CPU, graphics card and case fans by temperature graph, fixed percentage or RPM
-- A guided first setup finds each fan, names it and chooses how it runs
+- Recognises and names your fans, so setting up takes one question and one choice
 - See the last hour of temperatures and speeds, and why a fan sped up
 - Save up to five profiles for each fan
 - Make it yours with ten colour themes, or choose every colour yourself
@@ -27,9 +27,13 @@ Windows may warn that it doesn't recognise the app, because FanDeck has no paid 
 
 ## Your first few minutes
 
-The first time you open FanDeck, it speeds up one fan at a time and asks which one you noticed. Then you pick **Silent**, **Balanced** or **Turbo** for all of them. Water pumps are left on Automatic. You can run it again from **Settings > Fans**.
+The first time you open FanDeck, it asks whether your CPU is cooled by air or water, and shows the fans it recognised. Then you pick **Silent**, **Balanced** or **Turbo** for all of them. You can run it again from **Settings > Fans**.
 
-![The setup asking which fan sped up](pictures/setup.png)
+![The fans FanDeck recognised, already named](pictures/setup.png)
+
+FanDeck goes by the connector a fan is plugged into, and it knows the connector names of many motherboards. It can't see where a fan sits in the case, and fans that share a connector count as one. If a name is wrong, change it. **Help me find it** speeds a fan up and down in a steady rhythm, so you can pick it out.
+
+Water pumps stay on Automatic. With water cooling, so does anything that might be the pump, until you say what it is.
 
 ## Modes
 
