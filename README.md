@@ -10,8 +10,8 @@ FanDeck is a personal project. It works with motherboards and graphics cards tha
 
 **Recommended: the setup.** It can start with Windows and update itself.
 
-1. Install the [.NET 10 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/10.0) and the [PawnIO](https://pawnio.eu) driver.
-2. Download `FanDeck-Setup` from [Releases](https://github.com/baramundix/FanDeck/releases) and run it.
+1. Install the [.NET 10 Desktop Runtime (x64)](https://dotnet.microsoft.com/download/dotnet/10.0).
+2. Download `FanDeck-Setup` from [Releases](https://github.com/baramundix/FanDeck/releases) and run it. If the [PawnIO](https://pawnio.eu) driver is missing, which motherboard fans need, it offers to install that too.
 
 **Or the portable version.** Download `FanDeck-Portable` from the same page and run it from any folder. It has .NET built in, but still needs PawnIO for motherboard fans. Its settings go in a `FanDeck data` folder beside it. It can't start with Windows, and it tells you about new versions instead of installing them. Keep it somewhere only you can change, because it runs with admin rights.
 
@@ -42,7 +42,7 @@ Each fan has five profiles above its graph. A profile keeps the graph, the tempe
 
 ## Colours
 
-**Settings > Display** has light and dark themes and a choice of colours. Pick a ready-made one, or make your own with the slider or a colour code. **Tint the background** gives the whole window a hint of it. Colours that would be hard to read are adjusted just enough.
+**Settings > Display** has light and dark themes and a choice of colours. Pick a ready-made one, or make your own with a full colour picker. **Tint the background** gives the whole window a hint of it. To go further, **Choose every colour myself** sets the buttons, graph line, background, side panel, boxes and text separately. Colours that would be hard to read are adjusted just enough.
 
 ## Closing and quitting
 
